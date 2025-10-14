@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Contactos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>📇 Agenda</h1>
+            <p class="subtitle">Gestiona tus contactos de forma simple</p>
+        </header>
+        
+        <section class="form-section">
+            <h2>Nuevo Contacto</h2>
+            <form id="contactForm">
+                <div class="form-grid">
+                    <div class="input-group">
+                        <input type="text" id="nombre" name="nombre" placeholder=" " required>
+                        <label for="nombre">Nombre</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="text" id="apellido" name="apellido" placeholder=" " required>
+                        <label for="apellido">Apellido</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="tel" id="telefono" name="telefono" placeholder=" " required>
+                        <label for="telefono">Teléfono</label>
+                    </div>
+                </div>
+                <button type="submit" class="btn-submit">
+                    <span>Guardar</span>
+                </button>
+            </form>
+        </section>
+
+        <section class="contacts-section">
+            <h2>Contactos</h2>
+            <div id="contactsList" class="contacts-grid">
+                <div class="loading">Cargando...</div>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+![Mi captura de pantalla](image.png)
